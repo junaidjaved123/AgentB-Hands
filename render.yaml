@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: agentb-hands-relay
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python3 relay_https.py
+    envVars:
+      - key: RELAY_API_KEY
+        sync: false
+      - key: RELAY_DEVICE_TOKEN
+        sync: false
